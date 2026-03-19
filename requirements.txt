@@ -1,0 +1,4 @@
+ghostscript
+ocrmypdf
+pillow
+PyMuPDF
